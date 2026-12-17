@@ -296,6 +296,7 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
   <a class="sidebar-link" onclick="showSection('dao-chat')" data-section="dao-chat"><svg class="nicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A2.5 2.5 0 0 1 17.5 17H9l-4 3.5V6.5A2.5 2.5 0 0 1 7.5 4h10A2.5 2.5 0 0 1 20 6.5z"/><path d="M9 9h7M9 12.5h4.5"/></svg> DAO Chat</a>
   <a class="sidebar-link" onclick="showSection('oracle-draw')" data-section="oracle-draw"><svg class="nicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5V7a1.5 1.5 0 0 1 1.5-1.5h14A1.5 1.5 0 0 1 20.5 7v2.5a2.5 2.5 0 0 0 0 5V17a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 17v-2.5a2.5 2.5 0 0 0 0-5z"/><path d="M12 8.5v1.5M12 13.5v2"/></svg> Oracle Draw</a>
   <a class="sidebar-link" onclick="showSection('markets')" data-section="markets"><svg class="nicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-5M10 20v-8M15 20v-6M20 20V9"/><path d="M4 11.5 9.5 7l4 3L20 4"/><path d="M16.5 4H20v3.5"/></svg> Markets</a>
+  <a class="sidebar-link" onclick="showSection('rounds')" data-section="rounds"><svg class="nicon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9.5 2.5h5"/></svg> 5-minute rounds</a>
   <a class="sidebar-link" onclick="showSection('circuit')" data-section="circuit"><svg class="nicon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="9" rx="2"/><path d="M8 7.5v9M12 7.5v9M16 7.5v9"/></svg> Circuit</a>
   <a class="sidebar-link" onclick="showSection('reputation')" data-section="reputation"><svg class="nicon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.8 2.5 5.2 5.7.8-4.1 4 1 5.7L12 16.8 6.9 19.5l1-5.7-4.1-4 5.7-.8z"/></svg> Reputation</a>
   <a class="sidebar-link" onclick="showSection('streak')" data-section="streak"><svg class="nicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s5.5 4.2 5.5 9a5.5 5.5 0 0 1-11 0c0-2 1-3.6 2-4.7 0 1.7.9 2.6 1.8 2.6 1.4 0 1.9-1.4 1.7-3.3-.1-1.4-.4-2.6 0-3.6z"/></svg> Daily Streak</a>
@@ -337,6 +338,7 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
     <a class="doc-card" onclick="showSection('oracle-qa')"><div class="doc-card-icon"></div><div class="doc-card-title">Oracle Q&amp;A</div><div class="doc-card-desc">Ask under your wallet address, not your name. Governance, validators or the market. From 50,000 LUNC.</div></a>
     <a class="doc-card" onclick="showSection('dao-chat')"><div class="doc-card-icon"></div><div class="doc-card-title">DAO Chat</div><div class="doc-card-desc">Messages written to the chain itself. 5,000 LUNC each, and every tenth earns a draw entry.</div></a>
     <a class="doc-card" onclick="showSection('markets')"><div class="doc-card-icon"></div><div class="doc-card-title">Markets</div><div class="doc-card-desc">Yes-or-no questions about Terra Classic, answered by the chain at a fixed block. Predict from 1,000 LUNC or open your own market.</div></a>
+    <a class="doc-card" onclick="showSection('rounds')"><div class="doc-card-icon"></div><div class="doc-card-title">5-minute rounds</div><div class="doc-card-desc">Will BTC, ETH, LUNC or gold go up or down in the next five minutes? Every round settles on its own, from 1,000 LUNC.</div></a>
     <a class="doc-card" onclick="showSection('oracle-draw')"><div class="doc-card-icon"></div><div class="doc-card-title">Oracle Draw</div><div class="doc-card-desc">Daily and Weekly draws. The winner is computed from a secret committed before entries close, published afterwards so anyone can recheck it.</div></a>
     <a class="doc-card" onclick="showSection('reputation')"><div class="doc-card-icon"></div><div class="doc-card-title">Reputation</div><div class="doc-card-desc">Seven ranks, earned by contributing. Held in a smart contract, not our database.</div></a>
     <a class="doc-card" onclick="showSection('streak')"><div class="doc-card-icon"></div><div class="doc-card-title">Daily Streak</div><div class="doc-card-desc">Show up regularly for a weekly reward multiplier, cheaper questions and free entries.</div></a>
@@ -352,8 +354,9 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
     <tr><td><strong>Blockchain</strong></td><td>Terra Classic · columbus-5</td></tr>
     <tr><td><strong>Payment token</strong></td><td>LUNC</td></tr>
     <tr><td><strong>Token</strong></td><td>TCO (CW20) - Circuit rewards, see <a onclick="showSection('circuit')">Circuit</a></td></tr>
-    <tr><td><strong>Contracts</strong></td><td>Oracle Mask NFT · Oracle Score · Markets and its court - see <a onclick="showSection('architecture')">Contracts</a></td></tr>
+    <tr><td><strong>Contracts</strong></td><td>Oracle Mask NFT · Oracle Score · Markets and its court · 5-minute rounds - see <a onclick="showSection('architecture')">Contracts</a></td></tr>
     <tr><td><strong>Prediction markets</strong></td><td>Live since 29 September 2026 - see <a onclick="showSection('markets')">Markets</a></td></tr>
+    <tr><td><strong>5-minute rounds</strong></td><td>Live since 17 December 2026 - see <a onclick="showSection('rounds')">5-minute rounds</a></td></tr>
     <tr><td><strong>Draw selection</strong></td><td>Committed secret revealed at settlement, mixed with entry entropy - see <a onclick="showSection('oracle-draw')">Oracle Draw</a></td></tr>
     <tr><td><strong>Question history</strong></td><td>Public Git repository, every edit a timestamped commit</td></tr>
     <tr><td><strong>Off-chain parts</strong></td><td>Listed in full under <a onclick="showSection('architecture')">Contracts &amp; architecture</a></td></tr>
@@ -918,6 +921,79 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
   </table>
 </section>
 
+<!-- ROUNDS -->
+<section class="doc-section" id="section-rounds">
+  <div class="doc-tag">Protocol</div>
+  <h1 class="doc-title">5-minute <span>rounds</span></h1>
+  <p class="doc-subtitle">Up or down in the next five minutes, for BTC, ETH, LUNC and gold. A new round starts every five minutes and settles on its own.</p>
+  <div class="info-box warning"><strong>New.</strong> Rounds opened on 17 December 2026. The house answers a smaller set of rounds at first and its stake is capped; both limits are below.</div>
+
+  <h2>Where to play</h2>
+  <div class="callout info">
+    <svg class="nicon i-violet" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9.5 2.5h5"/></svg>
+    <div>Rounds live on <a href="https://terraoracle.io/markets" target="_blank" style="color:var(--accent2)"><b>terraoracle.io/markets</b></a>,
+    above the market list, and on the home page. Any Terra Classic wallet works.</div>
+  </div>
+
+  <h2>How a round works</h2>
+  <ol style="margin:8px 0 16px 20px;line-height:1.9;color:var(--muted);font-size:15px;">
+    <li><strong>Predict ahead.</strong> You pick UP or DOWN for the next round or the one after it. The round that is running is closed: by then part of the answer is already visible.</li>
+    <li><strong>The start price is recorded</strong> when the round begins, and <strong>the end price</strong> five minutes later. Rounds start on the clock: 20:00, 20:05, 20:10 UTC and so on.</li>
+    <li><strong>The round settles itself.</strong> End price above the start: UP wins. Below: DOWN wins. The outcome follows from the two recorded prices and the time; nobody posts it.</li>
+    <li><strong>Collect.</strong> Winners collect from the site, for any number of rounds at once. Terra Classic takes its usual transfer tax from the payout.</li>
+  </ol>
+
+  <h2>Stakes and payouts</h2>
+  <ul style="margin:8px 0 16px 20px;line-height:1.9;color:var(--muted);font-size:15px;">
+    <li>From <strong>1,000</strong> to <strong>1,000,000 LUNC</strong> per wallet on each side of one round. You may back both sides.</li>
+    <li>A correct call gets its stake back in full plus a share of the losing side, in proportion to the stake.</li>
+    <li>The fee is <strong>3% of the losing side only</strong>. Nobody pays a fee just for taking part, and a refunded round has no fee at all.</li>
+  </ul>
+  <table class="spec">
+    <tr><th>The round is refunded when</th><th></th></tr>
+    <tr><td>The end price equals the start price</td><td>Nobody won, everyone gets their stake back</td></tr>
+    <tr><td>One side is empty</td><td>There is nobody to win from - unless the house takes that side, see below</td></tr>
+    <tr><td>A price was not recorded within 2 minutes</td><td>The round cannot be judged fairly, so it is refunded</td></tr>
+  </table>
+
+  <h2>Where the prices come from</h2>
+  <p>At the start and at the end of every round the keeper reads the price from several exchanges and records the <strong>median</strong> on chain.
+  The transaction that records it also carries each exchange's own price, so anyone can compare it with the exchanges' history for that minute.</p>
+  <div class="callout info">
+    <svg class="nicon i-cyan" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.9"/></svg>
+    <div><b>A trusted price feed, stated plainly.</b> A contract cannot read an exchange. The keeper's key records the prices, and the contract accepts each price once:
+    a second record for the same round cannot overwrite the first. What keeps it honest is that every price it posts is public, with its sources, next to the exchanges' history.</div>
+  </div>
+
+  <h2>The house</h2>
+  <p>A round with players on one side only would have nobody to win from. About a minute before such a round starts, the <strong>house</strong> may take the other side
+  with its own LUNC, so the round can be played. It is a player like any other: it wins and loses on the same prices and by the same rules.</p>
+  <ul style="margin:8px 0 16px 20px;line-height:1.9;color:var(--muted);font-size:15px;">
+    <li>The house's capital is held <strong>inside the rounds contract</strong>, not in a wallet. It started with <strong>500,000 LUNC</strong> from the protocol's Liquidity and Reserve wallets.</li>
+    <li>One house stake is capped at <strong>50,000 LUNC</strong> and at <strong>2% of its capital</strong> - 10,000 LUNC at launch - so it can never stake itself empty.</li>
+    <li>At launch the house answers <strong>BTC and LUNC</strong> rounds, LUNC up to 5,000 LUNC, within a weekly loss budget. ETH and gold rounds play between players only.</li>
+    <li>Half of every round's fee goes back to the house capital, half to the treasury. With that, the house breaks even when it wins half of the rounds it answers.</li>
+    <li>The house may take the other side with part of the amount, never less than half. If it cannot offer that much, it stays out and the round is refunded. The site shows what it will cover before you predict.</li>
+  </ul>
+
+  <h2>What the chain enforces</h2>
+  <table class="spec">
+    <tr><td>Enforced by the contract</td><td>Stakes and limits, the payout arithmetic, the fee, the timing of every round, refunds, the house cap. The contract's LUNC always equals the house capital plus collected fees plus what players can still claim</td></tr>
+    <tr><td>Done by the keeper</td><td>Recording prices on time, placing the house's stake, crediting the house's winnings back to its capital. Its key cannot withdraw house capital or fees</td></tr>
+    <tr><td>Decided by the council multisig</td><td>Settings, pausing an asset, stopping the house, taking house capital out, contract upgrades - each one a proposal that needs two of three signatures</td></tr>
+    <tr><td>Checked by anyone</td><td>Every price with its sources, every stake and payout - all of it is in transactions on the chain</td></tr>
+  </table>
+  <p>If the keeper stops, nothing is lost: rounds whose price was not recorded are refunded after the 2-minute window, and every stake can be collected.</p>
+
+  <h2>Contract</h2>
+  <table class="spec">
+    <tr><td>Rounds · oracle-rounds 0.4.0</td><td><code>terra1n73g3el7a86ytmtvzds22c7h6dx6tpryrrdqeh2cmu4p3a2fcr9q79v4mp</code><br>code 11786 · sha256 <code>060a025433489bb20bda421b8c0a3a038fe4404dbe526c875126606f830bb514</code></td></tr>
+    <tr><td>Admin</td><td>Council multisig <code>terra1u5awyahn8xp5kzjf02vsnjnjqzasem4k04tu2yuhj0tsjtqx6pzs8h0rvx</code> · 2 of 3, the same council as Markets</td></tr>
+    <tr><td>Keeper</td><td><code>terra16v2ukk7dh2hvq73yksm63yxtdkd3tpljd79pa3</code></td></tr>
+    <tr><td>Parameters</td><td>Round 300 s · price window 120 s · fee 3% of the losing side · 1,000 to 1,000,000 LUNC per side · house stake up to 50,000 LUNC and 2% of its capital · half the fee to the house</td></tr>
+  </table>
+</section>
+
 <section class="doc-section" id="section-reputation">
   <div class="doc-tag">Protocol</div>
   <h1 class="doc-title">Oracle <span>Reputation</span></h1>
@@ -1095,6 +1171,7 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
     <tr><td><strong>DAO Chat</strong></td><td>5,000 LUNC/message</td><td>100% → Protocol Treasury</td></tr>
     <tr><td><strong>Daily Draw</strong></td><td>NFT mint fees</td><td>80% prizes · 10% → Protocol Treasury · 0.1% to the caller who triggers the draw · remainder carries into the next round</td></tr>
     <tr><td><strong>Weekly Draw</strong></td><td>NFT mint fees</td><td>80% prizes · 10% → Protocol Treasury · 0.1% to the caller who triggers the draw · remainder carries into the next round</td></tr>
+    <tr><td><strong>5-minute rounds</strong></td><td>3% of the losing side of each round</td><td>Half → rounds house capital<br>Half → Protocol Treasury</td></tr>
     <tr><td><strong>Oracle Mask NFTs</strong></td><td>25,000 – 250,000 LUNC</td><td>Minted on-chain via the Oracle Mask contract · 100% routed to the chosen Draw pool</td></tr>
   </table>
 
@@ -1118,9 +1195,11 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
     <tr><th>Wallet</th><th>%</th><th>Purpose</th></tr>
     <tr><td><strong style="color:#66ffaa;">REP Rewards</strong></td><td>25%</td><td>Weekly payouts to top 20% contributors by 7-day REP score</td></tr>
     <tr><td><strong style="color:#5493f7;">Reserve</strong></td><td>15%</td><td>Protocol stability buffer; also funds the streak entries in the Weekly pool</td></tr>
-    <tr><td><strong style="color:#ffd700;">Liquidity</strong></td><td>50%</td><td>Manual liquidity provision across selected trading pairs on Terra Classic DEXes</td></tr>
+    <tr><td><strong style="color:#ffd700;">Liquidity</strong></td><td>50%</td><td>Manual liquidity provision across selected trading pairs on Terra Classic DEXes, and capital for the 5-minute rounds house</td></tr>
     <tr><td><strong style="color:#c084fc;">Development</strong></td><td>10%</td><td>Protocol development, maintenance, and operations</td></tr>
   </table>
+  <p>On 17 December 2026, <strong>300,000 LUNC from Liquidity</strong> and <strong>200,000 LUNC from Reserve</strong> became the capital of the
+  <a onclick="showSection('rounds')">5-minute rounds</a> house. It is held in the rounds contract, and only the council multisig can take it out.</p>
 
   <h2>Protocol Wallets</h2>
   <p>All wallets are publicly visible on Terra Classic. Every transaction is on-chain and verifiable.</p>
@@ -1199,9 +1278,10 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
     <tr><td>Circuit Rewards</td><td>Cumulative merkle distributor for the TCO share of Circuit rounds<br><code>terra18pau9q25ykswgey8ckcfxhdln27nk23qv6af0pjs2vye5r5crmcs7w9fr0</code></td></tr>
     <tr><td>Markets</td><td>Prediction markets · bonds, pools, fees, payouts, challenges<br><code>terra1rz70ljfnfpppeg9tksszca23x8w97qrdql0z7yqn4ewf6aftc45qsrgge2</code></td></tr>
     <tr><td>Markets court</td><td>Council votes on challenged outcomes<br><code>terra1u3feuz2ugl884z3yakurm2ndynz6f83zsfsr0auzdnjztnrngshqycnqz2</code></td></tr>
-    <tr><td>Council multisig</td><td>Admin of Markets and its court · 2 of 3<br><code>terra1u5awyahn8xp5kzjf02vsnjnjqzasem4k04tu2yuhj0tsjtqx6pzs8h0rvx</code></td></tr>
+    <tr><td>Council multisig</td><td>Admin of Markets, its court and the rounds · 2 of 3<br><code>terra1u5awyahn8xp5kzjf02vsnjnjqzasem4k04tu2yuhj0tsjtqx6pzs8h0rvx</code></td></tr>
+    <tr><td>5-minute rounds</td><td>Up-or-down rounds · stakes, prices, payouts, house capital<br><code>terra1n73g3el7a86ytmtvzds22c7h6dx6tpryrrdqeh2cmu4p3a2fcr9q79v4mp</code></td></tr>
   </table>
-  <p>All eight are CosmWasm contracts on <code>columbus-5</code>, built reproducibly, with published source. None can be silently swapped: a migration is a transaction on the chain like any other.</p>
+  <p>All nine are CosmWasm contracts on <code>columbus-5</code>, built reproducibly, with published source. None can be silently swapped: a migration is a transaction on the chain like any other.</p>
   <div class="callout info">
     <div><b>The pool contracts now settle the rounds.</b> Entries are recorded in the contract,
     the winner is derived there from the revealed secret, and the payout comes from the contract
@@ -1283,6 +1363,14 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
     </tr>
 
     <tr>
+      <td><strong>5-minute rounds</strong><br>up-or-down rounds, house capital</td>
+      <td><code>terra1n73g3el7a86ytmtvzds22c7h6dx6tpryrrdqeh2cmu4p3a2fcr9q79v4mp</code></td>
+      <td>code <code>11786</code><br><code>060a025433489bb20bda421b8c0a3a038fe4404dbe526c875126606f830bb514</code></td>
+      <td>council multisig<br><code>terra1u5awyahn8xp5kzjf02vsnjnjqzasem4k04tu2yuhj0tsjtqx6pzs8h0rvx</code></td>
+      <td><a href="https://github.com/Baydashaaa/oracle-rounds" target="_blank">oracle-rounds</a></td>
+    </tr>
+
+    <tr>
       <td><strong>Oracle Prophecy</strong><br><span style="color:#ffb14e;">TEST deployment</span> &middot; prediction markets</td>
       <td><code>terra1w3f09yqcna09hgc562azuze8x4qdvnzanz429cwycm84m8lygffskwcu58</code></td>
       <td>code <code>11643</code><br><code>2060d6c7be53693192fa517b33420677d14d494a14077b024f2b84b33aa553ab</code></td>
@@ -1294,7 +1382,7 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
 
   <div class="callout info">
     <svg class="nicon i-cyan" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.9"/></svg>
-    <div><b>Who can migrate what.</b> Markets, its court and the multisig itself answer to the council multisig:
+    <div><b>Who can migrate what.</b> Markets, its court, the 5-minute rounds and the multisig itself answer to the council multisig:
     any change there needs two of three signatures, proposed and executed on chain. Every other contract above except Oracle Score and the
     Prophecy TEST deployment can be migrated by <code>terra1e44lprp0u2efr6m4e8t6r78y2pj2zawmwh0wj2</code>. Oracle Score answers to its own admin key <code>terra17gk9l2zmpkh0pxk5qg4fct4yvapet7cm9kpmuu</code>.
     Both are cold keys that no automated job holds. Day-to-day work - opening draw rounds,
