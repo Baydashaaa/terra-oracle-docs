@@ -432,6 +432,9 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
   <div class="info-box">
     <strong>Rank and streak discounts</strong> reduce the Treasury half only. The Weekly Pool half is fixed per tariff, so a discount never reduces the number of entries you receive.
   </div>
+  <div class="info-box">
+    <strong>Burn tax.</strong> Terra Classic burns a share of every transfer (1.5% at the time of writing), and it is taken out of the amount that arrives, not added on top. So the pool receives 24,625 of a Basic question’s 25,000, and the Treasury 4,925 of a 5,000 LUNC chat message. Your entries do not change: they are fixed by the tariff, not by what arrives.
+  </div>
   <h2>How to ask a question</h2>
   <div class="steps">
     <div class="step"><div class="step-num">1</div><div class="step-text">Connect your wallet on Terra Oracle Classic</div></div>
@@ -990,7 +993,7 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
 
   <h2>Contract</h2>
   <table class="spec">
-    <tr><td>Rounds · oracle-rounds 0.4.0</td><td><code>terra1n73g3el7a86ytmtvzds22c7h6dx6tpryrrdqeh2cmu4p3a2fcr9q79v4mp</code><br>code 11786 · sha256 <code>060a025433489bb20bda421b8c0a3a038fe4404dbe526c875126606f830bb514</code></td></tr>
+    <tr><td>Rounds · oracle-rounds 0.5.0</td><td><code>terra1n73g3el7a86ytmtvzds22c7h6dx6tpryrrdqeh2cmu4p3a2fcr9q79v4mp</code><br>code 11791 · sha256 <code>3240b30053972925b1cf29ecc19dd8253607ae922c4718d08d6c1c7479e23704</code></td></tr>
     <tr><td>Admin</td><td>Council multisig <code>terra1u5awyahn8xp5kzjf02vsnjnjqzasem4k04tu2yuhj0tsjtqx6pzs8h0rvx</code> · 2 of 3, the same council as Markets</td></tr>
     <tr><td>Keeper</td><td><code>terra16v2ukk7dh2hvq73yksm63yxtdkd3tpljd79pa3</code></td></tr>
     <tr><td>Parameters</td><td>Round 300 s · price window 120 s · fee 3% of the losing side · 1,000 to 1,000,000 LUNC per side · house stake up to 50,000 LUNC and 2% of its capital · half the fee to the house</td></tr>
@@ -1370,7 +1373,7 @@ h2:hover>.anchor,h3:hover>.anchor{opacity:.65}
     <tr>
       <td><strong>5-minute rounds</strong><br>up-or-down rounds, house capital</td>
       <td><code>terra1n73g3el7a86ytmtvzds22c7h6dx6tpryrrdqeh2cmu4p3a2fcr9q79v4mp</code></td>
-      <td>code <code>11786</code><br><code>060a025433489bb20bda421b8c0a3a038fe4404dbe526c875126606f830bb514</code></td>
+      <td>code <code>11791</code><br><code>3240b30053972925b1cf29ecc19dd8253607ae922c4718d08d6c1c7479e23704</code></td>
       <td>council multisig<br><code>terra1u5awyahn8xp5kzjf02vsnjnjqzasem4k04tu2yuhj0tsjtqx6pzs8h0rvx</code></td>
       <td><a href="https://github.com/Baydashaaa/oracle-rounds" target="_blank">oracle-rounds</a></td>
     </tr>
@@ -1526,8 +1529,8 @@ https://terra-classic-lcd.publicnode.com/cosmos/bank/v1beta1/balances/&lt;addres
   </div>
   <div class="callout info">
     <svg class="nicon i-gold" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5 21 19.5H3z"/><path d="M12 10v4"/><circle cx="12" cy="16.8" r=".9" style="fill:currentColor;stroke:none"/></svg>
-    <div><b>Burn tax.</b> Terra Classic applies a 0.5% burn tax to the contract’s outgoing transfer, so a pool receives
-    99.5% of the mint price. The contract itself forwards 100% and keeps no balance.</div>
+    <div><b>Burn tax.</b> Terra Classic applies its burn tax (1.5% at the time of writing) to the contract’s outgoing transfer, so a pool receives
+    98.5% of the mint price. The contract itself forwards 100% and keeps no balance.</div>
   </div>
 
   <h2>Mint message</h2>
