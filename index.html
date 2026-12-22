@@ -1204,7 +1204,8 @@ tr:last-child td{border-bottom:0}
   <ul style="margin:8px 0 16px 20px;line-height:1.9;color:var(--muted);font-size:15px;">
     <li>From <strong>1,000</strong> to <strong>1,000,000 LUNC</strong> per wallet on each side of one round. You may back both sides.</li>
     <li>A correct call gets its stake back in full plus a share of the losing side, in proportion to the stake.</li>
-    <li>The fee is <strong>3% of the losing side only</strong>. Nobody pays a fee just for taking part, and a refunded round has no fee at all.</li>
+    <li>The fee is <strong>3% of the losing side only</strong>. Nobody pays a fee just for taking part, and a refunded round has no game fee.</li>
+    <li>Two network costs apply to every prediction, refunded ones included: the <strong>network tax</strong> (about 1.5%) on what you collect from the contract, and <strong>gas</strong> for the predict and collect transactions (about 11 and 13 LUNC). So a refunded prediction comes back about 1.5% lighter, less gas. The site shows all of this before you sign.</li>
   </ul>
   <table class="spec">
     <tr><th>The round is refunded when</th><th></th></tr>
@@ -1227,9 +1228,9 @@ tr:last-child td{border-bottom:0}
   with its own LUNC, so the round can be played. It is a player like any other: it wins and loses on the same prices and by the same rules.</p>
   <ul style="margin:8px 0 16px 20px;line-height:1.9;color:var(--muted);font-size:15px;">
     <li>The house's capital is held <strong>inside the rounds contract</strong>, not in a wallet. It started with <strong>500,000 LUNC</strong> from the protocol's Liquidity and Reserve wallets.</li>
-    <li>Two sets of limits. <strong>The contract's ceiling</strong>: one house stake is at most <strong>50,000 LUNC</strong> and <strong>2% of its capital</strong>, and the contract refuses anything above, so the house can never stake itself empty. <strong>The keeper's live limits</strong> are lower. For the 30-day pilot from 21 December 2026: one stake at most <strong>0.75% of capital</strong> (about 3,700 LUNC now, half that on LUNC rounds), and house losses at most <strong>2% of the week's starting capital</strong> per week.</li>
+    <li>Two sets of limits. <strong>The contract's ceiling</strong>: one house stake is at most <strong>50,000 LUNC</strong> and <strong>2% of its capital</strong>, and the contract refuses anything above, so the house can never stake itself empty. <strong>The keeper's live limits</strong> are lower. For the 30-day pilot from 21 December 2026: one stake at most <strong>0.75% of capital</strong> (about 3,700 LUNC now, half that on LUNC rounds), and house losses at most <strong>2% of the week's starting capital</strong> per week. Topping up the house during a week does not raise that week's limit; a larger capital counts from the next week.</li>
     <li>At launch the house answers <strong>BTC and LUNC</strong> rounds only; ETH and gold rounds play between players. Another asset joins once it has 10 or more player bets a day. When the rounds are busy enough to run on their own, the house only fills an empty side.</li>
-    <li>Half of every round's fee goes back to the house capital, half to the treasury. With that, the house breaks even when it wins half of the rounds it answers. <em>Proposed to the council (proposal 4): 15% of the fee to the keeper, to pay for its gas, out of the treasury's half; the house keeps its half.</em></li>
+    <li>Half of every round's fee goes back to the house capital, half to the treasury. With that, when the house stakes <strong>H</strong> against players' <strong>P</strong>, it breaks even if it wins a share <strong>H / (P + H)</strong> of such rounds: half of them when it matches the players in full, about one in three when it covers half. <em>Draft, not yet submitted on chain (proposal 4): 15% of the fee to the keeper, to pay for its gas, out of the treasury's half; the house keeps its half.</em></li>
     <li>The house may take the other side with part of the amount, never less than half. If it cannot offer that much, it stays out and the round is refunded. The site shows what it will cover before you predict.</li>
   </ul>
 
@@ -1253,7 +1254,7 @@ tr:last-child td{border-bottom:0}
     <tr><td>Parameters</td><td>Round 300 s · price window 120 s · fee 3% of the losing side · 1,000 to 1,000,000 LUNC per side</td></tr>
     <tr><td>House ceiling (contract)</td><td>One stake up to 50,000 LUNC and 2% of the house capital</td></tr>
     <tr><td>House limits (keeper, pilot)</td><td>One stake up to 0.75% of capital, half on LUNC · losses up to 2% of week-start capital per week · covers at least half of the other side or stays out</td></tr>
-    <tr><td>Fee split</td><td>Half to the house capital, half to the treasury · proposal 4: 15% of the fee to the keeper from the treasury half</td></tr>
+    <tr><td>Fee split</td><td>Half to the house capital, half to the treasury · proposal 4 (draft, not yet on chain): 15% of the fee to the keeper from the treasury half</td></tr>
   </table>
 </section>
 
@@ -1431,7 +1432,7 @@ tr:last-child td{border-bottom:0}
     <tr><td><strong>DAO Chat</strong></td><td>5,000 LUNC/message</td><td>100% → Protocol Treasury</td></tr>
     <tr><td><strong>Daily Draw</strong></td><td>NFT mint fees</td><td>80% prizes · 10% → Protocol Treasury · 0.1% to the caller who triggers the draw · remainder carries into the next round</td></tr>
     <tr><td><strong>Weekly Draw</strong></td><td>NFT mint fees</td><td>80% prizes · 10% → Protocol Treasury · 0.1% to the caller who triggers the draw · remainder carries into the next round</td></tr>
-    <tr><td><strong>5-minute rounds</strong></td><td>3% of the losing side of each round</td><td>Half → rounds house capital<br>Half → Protocol Treasury<br><small>Proposal 4: 15% of the fee → keeper gas, from the treasury half</small></td></tr>
+    <tr><td><strong>5-minute rounds</strong></td><td>3% of the losing side of each round</td><td>Half → rounds house capital<br>Half → Protocol Treasury<br><small>Proposal 4 (draft, not yet on chain): 15% of the fee → keeper gas, from the treasury half</small></td></tr>
     <tr><td><strong>Oracle Mask NFTs</strong></td><td>25,000 – 250,000 LUNC</td><td>Minted on-chain via the Oracle Mask contract · 100% routed to the chosen Draw pool</td></tr>
   </table>
 
